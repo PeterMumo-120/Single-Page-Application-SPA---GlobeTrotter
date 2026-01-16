@@ -1,0 +1,31 @@
+#search-btn {
+  padding: 1px;
+}
+
+body {
+font-family: Arial;
+}
+
+
+header {
+  padding: 1rem;
+  color: white;
+  text-align: center;
+}
+
+.neighbor-btn:hover {
+  background: #ddd;
+}
+
+#error-message {
+  color: red;
+}
+
+#languages-list {
+  padding-left: 20px;
+}
+
+.country-card {
+  margin: auto;
+  background: white;
+  padding: 1rem;
