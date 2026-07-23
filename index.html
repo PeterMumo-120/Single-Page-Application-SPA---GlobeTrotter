@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Wordly Dictionary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Toggle box with a moon icon (dark mode) and sun icon (light mode) -->
+  <div id="themeToggle">
+    <button id="darkBtn"></button>
+    <button id="lightBtn"></button>
+  </div>
+
+  <h1>📚 Wordly Dictionary</h1>
+  <p>Search words and find their meanings</p>
+
+  <!-- Search form -->
+  <form id="searchForm">
+    <input type="text" id="wordInput" placeholder="Search for a word (e.g., hello)..." required />
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- Error message shows up here if the word isn't found -->
+  <p id="errorMessage" class="hidden"></p>
+
+  <!-- Definition result shows up here -->
+  <div id="resultCard" class="hidden">
+    <h2 id="resultWord"></h2>
+    <p id="resultPhonetic"></p>
+    <p id="resultPartOfSpeech"></p>
+    <p id="resultDefinition"></p>
+    <p id="resultExample"></p>
+    <button id="saveBtn">⭐ Save Word</button>
+  </div>
+
+  <!-- List of saved words -->
+  <h2>Saved Favorites</h2>
+  <ul id="savedList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
